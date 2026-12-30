@@ -1,0 +1,2 @@
+# Keep bytes unchanged so that the hashes match on every system
+* -text
